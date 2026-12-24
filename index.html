@@ -3,82 +3,130 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0b0f17" />
+    <meta name="theme-color" content="#080d18" />
+    <meta name="author" content="Jacob Daudi Malugu" />
+    <meta name="robots" content="index, follow" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://nikae.net/" />
     <meta
       name="description"
-      content="Jacob's portfolio and project hub for web applications, creative media, and backend development."
+      content="Jacob Daudi Malugu's portfolio and project hub for web applications, creative media, and backend development."
     />
-    <meta property="og:title" content="Jacob — nikae.net Portfolio" />
+    <meta property="og:title" content="Jacob Daudi Malugu — nikae.net Portfolio" />
     <meta
       property="og:description"
       content="Practical web applications, creative projects, and backend engineering."
     />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Jacob — nikae.net Portfolio" />
+    <meta name="twitter:title" content="Jacob Daudi Malugu — nikae.net Portfolio" />
     <meta
       name="twitter:description"
       content="Practical web applications, creative projects, and backend engineering."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://nikae.net/" />
+    <meta property="og:site_name" content="nikae.net" />
+    <meta property="og:locale" content="en_US" />
     <meta
       property="og:image"
-      content="https://avatars.githubusercontent.com/u/102912657?v=4"
+      content="https://nikae.net/assets/images/jacob-daudi-malugu-profile.jpg"
     />
+    <meta property="og:image:alt" content="Portrait of Jacob Daudi Malugu" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1100" />
+    <meta property="og:image:height" content="1400" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jacob Daudi Malugu",
+        "url": "https://nikae.net/",
+        "email": "jacobmalugu@gmail.com",
+        "sameAs": [
+          "https://github.com/jacquesonjac",
+          "https://www.linkedin.com/in/jacob-daudi-72b49a10a"
+        ],
+        "knowsAbout": [
+          "Web Development",
+          "React",
+          "Node.js",
+          "PostgreSQL",
+          "Git"
+        ]
+      }
+    </script>
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0f17'/%3E%3Ccircle cx='32' cy='32' r='20' fill='%2338bdf8'/%3E%3Cpath d='M24 22h16v6H24zm0 12h16v8H24z' fill='%2307101d'/%3E%3C/svg%3E"
     />
-    <title>Jacob — nikae.net Portfolio &amp; Project Hub</title>
+    <title>Jacob Daudi Malugu — nikae.net Portfolio &amp; Project Hub</title>
     <script>
       (() => {
-        const savedTheme = localStorage.getItem("nikae-theme");
+        let savedTheme = null;
+        try {
+          savedTheme = localStorage.getItem("nikae-theme");
+        } catch (_) {}
         const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
         document.documentElement.dataset.theme = savedTheme || systemTheme;
       })();
     </script>
     <style>
       :root {
-        --bg: #0b0f17;
-        --bg-elevated: #101625;
-        --surface: #121826;
-        --surface-hover: #171f31;
-        --border: #253047;
-        --text: #f1f5ff;
-        --muted: #a1aec4;
-        --accent: #67c9f5;
-        --accent-strong: #38bdf8;
-        --accent-hover: #82d4fa;
-        --accent-soft: rgba(56, 189, 248, 0.12);
-        --accent-glow: rgba(56, 189, 248, 0.08);
-        --success: #67c9f5;
-        --radius: 16px;
-        --shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+        --bg: #080d18;
+        --bg-elevated: #0d1424;
+        --surface: #111827;
+        --surface-hover: #182238;
+        --border: #26344d;
+        --text: #f4f7ff;
+        --muted: #a9b4c8;
+        --accent: #65d4c6;
+        --accent-strong: #44bfb1;
+        --accent-hover: #86e5d9;
+        --accent-soft: rgba(101, 212, 198, 0.12);
+        --accent-glow: rgba(101, 212, 198, 0.09);
+        --success: #65d4c6;
+        --radius: 18px;
+        --shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
         color-scheme: dark;
       }
 
       :root[data-theme="light"] {
-        --bg: #f4f7f5;
+        --bg: #f5f7fb;
         --bg-elevated: #ffffff;
         --surface: #ffffff;
-        --surface-hover: #edf5ef;
-        --border: #d4ded7;
-        --text: #142019;
-        --muted: #607068;
-        --accent: #168a4a;
-        --accent-strong: #10783f;
-        --accent-hover: #1da65a;
-        --accent-soft: rgba(22, 138, 74, 0.1);
-        --accent-glow: rgba(22, 138, 74, 0.08);
-        --success: #168a4a;
-        --shadow: 0 20px 50px rgba(36, 78, 52, 0.12);
+        --surface-hover: #edf7f5;
+        --surface-tint: #f7fbfa;
+        --surface-blue: #f0f4fa;
+        --surface-accent: #edf8f6;
+        --border: #d8e0e9;
+        --text: #152033;
+        --muted: #627087;
+        --accent: #087f83;
+        --accent-strong: #07676a;
+        --accent-hover: #09989d;
+        --accent-soft: rgba(8, 127, 131, 0.1);
+        --accent-glow: rgba(8, 127, 131, 0.08);
+        --success: #087f83;
+        --shadow: 0 22px 55px rgba(28, 52, 78, 0.12);
         color-scheme: light;
+      }
+
+      :root[data-theme="light"] body {
+        background:
+          radial-gradient(circle at 88% 5%, rgba(8, 127, 131, 0.09), transparent 24rem),
+          radial-gradient(circle at 5% 42%, rgba(73, 119, 173, 0.07), transparent 29rem),
+          linear-gradient(135deg, #f8fafc 0%, #f3f6f9 100%);
+      }
+
+      :root[data-theme="light"] .nav {
+        background: rgba(248, 250, 252, 0.94);
+        box-shadow: 0 1px 0 rgba(21, 32, 51, 0.025);
       }
 
       * {
@@ -95,12 +143,18 @@
         min-width: 320px;
         font-family: "DM Sans", Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
         background:
-          radial-gradient(circle at 85% 8%, var(--accent-glow), transparent 22rem),
+          radial-gradient(circle at 88% 6%, var(--accent-glow), transparent 24rem),
+          radial-gradient(circle at 8% 52%, rgba(69, 110, 180, 0.055), transparent 28rem),
           var(--bg);
         color: var(--text);
-        line-height: 1.65;
+        line-height: 1.68;
         -webkit-font-smoothing: antialiased;
         transition: background-color 180ms ease, color 180ms ease;
+      }
+
+      ::selection {
+        background: var(--accent);
+        color: #07111d;
       }
 
       a {
@@ -142,6 +196,11 @@
         align-items: center;
         justify-content: space-between;
         border-bottom: 1px solid var(--border);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: color-mix(in srgb, var(--bg) 92%, transparent);
+        backdrop-filter: blur(16px);
       }
 
       .brand {
@@ -177,7 +236,25 @@
 
       .nav-links a {
         position: relative;
+        min-height: 24px;
+        display: inline-flex;
+        align-items: center;
         transition: color 160ms ease, transform 160ms ease;
+      }
+
+      .nav-links a:not(.nav-github)[aria-current="true"] {
+        color: var(--text);
+      }
+
+      .nav-links a:not(.nav-github)[aria-current="true"]::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: -0.7rem;
+        height: 2px;
+        border-radius: 999px;
+        background: var(--accent);
       }
 
       .nav-links a:hover {
@@ -232,12 +309,45 @@
         position: relative;
         min-height: 510px;
         display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(260px, 320px);
+        gap: 3rem;
         align-items: center;
         padding: 5.25rem 0 5.5rem;
       }
 
       .hero-content {
         max-width: 790px;
+        min-width: 0;
+      }
+
+      .hero-portrait {
+        justify-self: end;
+        width: min(100%, 320px);
+        aspect-ratio: 4 / 5;
+        overflow: hidden;
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        background: var(--surface);
+        box-shadow: var(--shadow);
+        position: relative;
+        isolation: isolate;
+        animation: portrait-float 7s ease-in-out infinite;
+      }
+
+      .hero-portrait::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        background: linear-gradient(145deg, transparent 55%, var(--accent-glow));
+        pointer-events: none;
+      }
+
+      .hero-portrait img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
       }
 
       .eyebrow {
@@ -261,9 +371,9 @@
 
       .hero h1 {
         max-width: 760px;
-        font-size: clamp(2.75rem, 7vw, 5.3rem);
-        line-height: 0.99;
-        letter-spacing: -0.065em;
+        font-size: clamp(2.75rem, 7vw, 5.15rem);
+        line-height: 1.02;
+        letter-spacing: -0.072em;
         margin-bottom: 1.6rem;
         font-family: "Manrope", "DM Sans", sans-serif;
         font-weight: 800;
@@ -283,6 +393,31 @@
       .hero-sub strong {
         color: var(--text);
         font-weight: 700;
+      }
+
+      .hero-proof {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.65rem;
+        margin-top: 1.75rem;
+      }
+
+      .hero-proof span {
+        display: inline-flex;
+        align-items: center;
+        min-height: 38px;
+        padding: 0.5rem 0.75rem;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        background: var(--surface);
+        color: var(--muted);
+        font-size: 0.78rem;
+        font-weight: 750;
+      }
+
+      .hero-proof strong {
+        color: var(--text);
+        margin-right: 0.35rem;
       }
 
       .hero-actions,
@@ -393,7 +528,7 @@
       :root[data-theme="light"] .card-featured {
         background:
           radial-gradient(circle at 100% 0, var(--accent-glow), transparent 23rem),
-          linear-gradient(145deg, var(--surface), var(--bg-elevated));
+          linear-gradient(145deg, var(--surface-accent), var(--surface-blue));
       }
 
       .card:hover {
@@ -505,10 +640,16 @@
 
       .link-primary {
         color: var(--accent);
+        min-height: 24px;
+        display: inline-flex;
+        align-items: center;
       }
 
       .link-muted {
         color: var(--muted);
+        min-height: 24px;
+        display: inline-flex;
+        align-items: center;
       }
 
       .link-primary:hover,
@@ -518,8 +659,71 @@
 
       .skills-grid {
         display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1.25rem;
+      }
+
+      .language-grid {
+        display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 1.25rem;
+      }
+
+      .resume-placeholder {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 1rem;
+        padding: 1.5rem;
+        border: 1px dashed var(--border);
+        border-radius: var(--radius);
+        background: var(--surface);
+      }
+
+      .resume-placeholder h3 {
+        margin-bottom: 0.25rem;
+        font-size: 1rem;
+      }
+
+      .resume-placeholder p {
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .resume-card {
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(250px, 0.75fr);
+        gap: 1.25rem;
+      }
+
+      .resume-summary,
+      .resume-actions {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.5rem;
+      }
+
+      .resume-summary h3 {
+        margin-bottom: 0.55rem;
+        font-size: 1.15rem;
+      }
+
+      .resume-summary p {
+        color: var(--muted);
+      }
+
+      .resume-actions {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+        gap: 0.8rem;
+      }
+
+      .resume-actions .chip {
+        color: var(--muted);
       }
 
       .skill-box {
@@ -553,12 +757,46 @@
       }
 
       :root[data-theme="light"] .card {
-        background: var(--surface);
+        background:
+          linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(242, 247, 250, 0.96));
+        box-shadow: 0 10px 30px rgba(35, 58, 82, 0.055);
+      }
+
+      :root[data-theme="light"] .card:hover {
+        border-color: rgba(8, 127, 131, 0.38);
+        box-shadow: 0 20px 42px rgba(35, 58, 82, 0.11);
       }
 
       :root[data-theme="light"] .feature-points span,
       :root[data-theme="light"] .chip {
         color: var(--text);
+      }
+
+      :root[data-theme="light"] .feature-points span {
+        background: var(--surface-tint);
+      }
+
+      :root[data-theme="light"] .chip {
+        background: var(--surface-accent);
+      }
+
+      :root[data-theme="light"] .skill-box {
+        background:
+          linear-gradient(145deg, var(--surface), var(--surface-tint));
+        box-shadow: 0 8px 24px rgba(35, 58, 82, 0.045);
+      }
+
+      :root[data-theme="light"] .resume-summary,
+      :root[data-theme="light"] .resume-actions {
+        background:
+          linear-gradient(145deg, var(--surface), var(--surface-tint));
+      }
+
+      :root[data-theme="light"] .contact-strip {
+        background:
+          radial-gradient(circle at 100% 100%, rgba(8, 127, 131, 0.12), transparent 17rem),
+          linear-gradient(145deg, var(--surface), var(--surface-accent));
+        box-shadow: 0 14px 38px rgba(35, 58, 82, 0.08);
       }
 
       .contact-strip h2 {
@@ -615,6 +853,117 @@
         color: var(--text);
       }
 
+      .reveal-ready [data-reveal] {
+        opacity: 0;
+        transform: translateY(22px);
+        transition:
+          opacity 700ms cubic-bezier(0.22, 1, 0.36, 1),
+          transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      .reveal-ready [data-reveal].is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .reveal-ready [data-reveal-delay="1"] {
+        transition-delay: 80ms;
+      }
+
+      .reveal-ready [data-reveal-delay="2"] {
+        transition-delay: 160ms;
+      }
+
+      .hero-content > * {
+        animation: hero-enter 650ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      .hero-content > :nth-child(2) {
+        animation-delay: 70ms;
+      }
+
+      .hero-content > :nth-child(3) {
+        animation-delay: 130ms;
+      }
+
+      .hero-content > :nth-child(4) {
+        animation-delay: 190ms;
+      }
+
+      .hero-content > :nth-child(5) {
+        animation-delay: 250ms;
+      }
+
+      .card {
+        transition:
+          transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+          border-color 220ms ease,
+          box-shadow 220ms ease,
+          background 220ms ease;
+      }
+
+      .card::before {
+        content: "";
+        position: absolute;
+        inset: 0 0 auto;
+        height: 2px;
+        background: linear-gradient(90deg, transparent, var(--accent), transparent);
+        opacity: 0;
+        transform: scaleX(0.6);
+        transition: opacity 220ms ease, transform 220ms ease;
+      }
+
+      .card:hover::before {
+        opacity: 0.9;
+        transform: scaleX(1);
+      }
+
+      .skill-box,
+      .resume-card,
+      .contact-strip {
+        transition: border-color 220ms ease, box-shadow 220ms ease, transform 220ms ease;
+      }
+
+      .skill-box:hover {
+        border-color: var(--accent);
+        transform: translateY(-3px);
+        box-shadow: 0 14px 34px var(--accent-glow);
+      }
+
+      .btn,
+      .theme-toggle,
+      .nav-links a,
+      .chip {
+        transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      @keyframes hero-enter {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes portrait-float {
+        0%, 100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-7px);
+        }
+      }
+
+      @media (min-width: 761px) and (max-width: 980px) {
+        .skills-grid,
+        .language-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
       @media (max-width: 760px) {
         .page {
           width: min(100% - 32px, 1120px);
@@ -628,13 +977,18 @@
           gap: 1rem;
         }
 
-        .nav-links a:first-child {
-          display: none;
-        }
-
         .hero {
+          grid-template-columns: 1fr;
+          gap: 2rem;
           min-height: 480px;
           padding: 4rem 0;
+        }
+
+        .hero-portrait {
+          order: -1;
+          justify-self: center;
+          width: min(190px, 60%);
+          border-radius: 20px;
         }
 
         .section {
@@ -648,7 +1002,12 @@
         }
 
         .grid,
-        .skills-grid {
+        .skills-grid,
+        .language-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .resume-card {
           grid-template-columns: 1fr;
         }
 
@@ -702,6 +1061,23 @@
         }
       }
 
+      @media (max-width: 360px) {
+        .brand {
+          font-size: 1.08rem;
+        }
+
+        .nav-links {
+          gap: 0.55rem;
+          font-size: 0.8rem;
+        }
+
+        .theme-toggle {
+          width: 36px;
+          height: 36px;
+          flex-basis: 36px;
+        }
+      }
+
       @media (prefers-reduced-motion: reduce) {
         html {
           scroll-behavior: auto;
@@ -711,6 +1087,13 @@
         *::before,
         *::after {
           transition-duration: 0.01ms !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+        }
+
+        .reveal-ready [data-reveal] {
+          opacity: 1;
+          transform: none;
         }
       }
     </style>
@@ -721,12 +1104,13 @@
       <header class="nav" aria-label="Primary navigation">
         <a href="#top" class="brand" aria-label="nikae.net home">nikae<span>.net</span></a>
         <nav class="nav-links" aria-label="Main">
-          <a href="#projects">Projects</a>
-          <a href="#about">About</a>
+          <a href="#projects" data-section-link="projects">Projects</a>
+          <a href="#about" data-section-link="about">About</a>
+          <a href="#resume" data-section-link="resume">Résumé</a>
           <a href="https://github.com/jacquesonjac" class="nav-github" target="_blank" rel="noreferrer">
             GitHub ↗
           </a>
-          <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme">
+          <button class="theme-toggle" type="button" aria-label="Switch to light theme" aria-pressed="false" title="Switch theme">
             <span aria-hidden="true">☀</span>
           </button>
         </nav>
@@ -738,8 +1122,8 @@
             <p class="eyebrow">Portfolio &amp; Project Hub</p>
             <h1 id="hero-title">I build useful software for the <span>real world.</span></h1>
             <p class="hero-sub">
-              <strong>Hi, I’m Jacob.</strong> A full-stack developer in training creating practical
-              inventory systems, creative web experiences, and database projects.
+              <strong>Hi, I’m Jacob Daudi Malugu.</strong> A full-stack developer building practical
+              inventory systems, creative web experiences, and database-driven applications.
             </p>
             <div class="hero-actions">
               <a href="#projects" class="btn btn-primary">Explore projects ↓</a>
@@ -753,17 +1137,31 @@
                 View GitHub ↗
               </a>
             </div>
+            <div class="hero-proof" aria-label="Professional highlights">
+              <span><strong>3</strong> selected projects</span>
+              <span><strong>Full-stack</strong> development</span>
+              <span><strong>Open</strong> to opportunities</span>
+            </div>
           </div>
+          <figure class="hero-portrait">
+            <img
+              src="assets/images/jacob-daudi-malugu-profile.jpg"
+              alt="Portrait of Jacob Daudi Malugu"
+              width="1100"
+              height="1400"
+              fetchpriority="high"
+            />
+          </figure>
         </section>
 
         <section id="projects" class="section" aria-labelledby="projects-title">
-          <div class="section-head">
+          <div class="section-head" data-reveal>
             <h2 id="projects-title">Selected projects</h2>
             <p>Independent tools and experiments built around real workflows and continuous learning.</p>
           </div>
 
           <div class="grid">
-            <article class="card card-featured">
+            <article class="card card-featured" data-reveal>
               <div class="card-top">
                 <span class="card-tag">Web App · Retail &amp; POS</span>
                 <span class="status">Live</span>
@@ -807,7 +1205,7 @@
               </div>
             </article>
 
-            <article class="card">
+            <article class="card" data-reveal data-reveal-delay="1">
               <div class="card-top">
                 <span class="card-tag">Media · Creative Hub</span>
                 <span class="status">Active</span>
@@ -834,7 +1232,7 @@
               </div>
             </article>
 
-            <article class="card">
+            <article class="card" data-reveal data-reveal-delay="2">
               <div class="card-top">
                 <span class="card-tag">Backend · Open Source</span>
                 <span class="status">Coursework</span>
@@ -866,33 +1264,49 @@
         </section>
 
         <section id="about" class="section" aria-labelledby="about-title">
-          <div class="section-head">
-            <h2 id="about-title">Skills &amp; approach</h2>
-            <p>I learn by building complete software, from interface to database and deployment.</p>
+          <div class="section-head" data-reveal>
+            <h2 id="about-title">Knowledge &amp; skills</h2>
+            <p>
+              My learning and projects have built a foundation across programming, web development,
+              databases, and software tools.
+            </p>
           </div>
 
           <div class="skills-grid">
-            <div class="skill-box">
-              <h3>Frontend</h3>
+            <div class="skill-box" data-reveal>
+              <h3>Programming Foundations</h3>
               <div class="chips">
+                <span class="chip">Python Fundamentals</span>
+                <span class="chip">Data Structures</span>
+                <span class="chip">Algorithms with Python</span>
+              </div>
+            </div>
+
+            <div class="skill-box" data-reveal data-reveal-delay="1">
+              <h3>Frontend Development</h3>
+              <div class="chips">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
                 <span class="chip">React</span>
                 <span class="chip">Vite</span>
-                <span class="chip">JavaScript</span>
-                <span class="chip">HTML &amp; CSS</span>
+                <span class="chip">Responsive Web Design</span>
               </div>
             </div>
 
-            <div class="skill-box">
-              <h3>Backend &amp; Data</h3>
+            <div class="skill-box" data-reveal data-reveal-delay="1">
+              <h3>Backend &amp; Databases</h3>
               <div class="chips">
+                <span class="chip">Backend Development</span>
+                <span class="chip">APIs</span>
                 <span class="chip">Node.js</span>
                 <span class="chip">Express</span>
+                <span class="chip">Relational Databases</span>
                 <span class="chip">PostgreSQL</span>
-                <span class="chip">Bash</span>
               </div>
             </div>
 
-            <div class="skill-box">
+            <div class="skill-box" data-reveal data-reveal-delay="2">
               <h3>Tools &amp; Workflow</h3>
               <div class="chips">
                 <span class="chip">Git &amp; GitHub</span>
@@ -904,8 +1318,60 @@
           </div>
         </section>
 
+        <section class="section" aria-labelledby="languages-title">
+          <div class="section-head" data-reveal>
+            <h2 id="languages-title">Languages</h2>
+            <p>Fluent in English and Swahili, with foundational Spanish proficiency.</p>
+          </div>
+          <div class="language-grid">
+            <article class="skill-box" data-reveal>
+              <h3>English</h3>
+              <div class="chips">
+                <span class="chip">Fluent · Spoken &amp; written</span>
+              </div>
+            </article>
+            <article class="skill-box" data-reveal data-reveal-delay="1">
+              <h3>Swahili</h3>
+              <div class="chips">
+                <span class="chip">Fluent · Spoken &amp; written</span>
+              </div>
+            </article>
+            <article class="skill-box" data-reveal data-reveal-delay="2">
+              <h3>Spanish</h3>
+              <div class="chips">
+                <span class="chip">A1 · Professional Spanish</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="resume" class="section" aria-labelledby="resume-title">
+          <div class="section-head" data-reveal>
+            <h2 id="resume-title">Résumé</h2>
+            <p>A concise, recruiter-ready resume based on my portfolio and current experience.</p>
+          </div>
+          <div class="resume-card" data-reveal>
+            <div class="resume-summary">
+              <h3>Full-Stack Web Developer</h3>
+              <p>
+                Builds practical inventory, point-of-sale, database, and media applications
+                with JavaScript, React, Node.js, PostgreSQL, and Git.
+              </p>
+            </div>
+            <div class="resume-actions">
+              <span class="chip">PDF · 1 page</span>
+              <a href="/resume/" class="btn btn-primary" target="_blank" rel="noreferrer">
+                View résumé ↗
+              </a>
+              <a href="/assets/documents/jacob-daudi-malugu-resume.pdf" class="btn btn-secondary" download>
+                Download PDF ↓
+              </a>
+            </div>
+          </div>
+        </section>
+
         <section class="section" aria-labelledby="contact-title">
-          <div class="contact-strip">
+          <div class="contact-strip" data-reveal>
             <div>
               <h2 id="contact-title">Let’s work together</h2>
               <p>
@@ -919,7 +1385,7 @@
               <a
                 href="mailto:jacobmalugu@gmail.com"
                 class="btn btn-primary"
-                aria-label="Email Jacob Malugu"
+                aria-label="Email Jacob Daudi Malugu"
               >
                 Email me
               </a>
@@ -947,7 +1413,7 @@
       </main>
 
       <footer class="footer">
-        <p>© 2026 nikae.net · Jacob</p>
+        <p>© <span id="current-year">2026</span> nikae.net · Jacob Daudi Malugu</p>
         <a href="https://github.com/jacquesonjac" target="_blank" rel="noreferrer">
           github.com/jacquesonjac
         </a>
@@ -964,18 +1430,69 @@
           const isLight = root.dataset.theme === "light";
           icon.textContent = isLight ? "☾" : "☀";
           toggle.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+          toggle.setAttribute("aria-pressed", isLight ? "true" : "false");
           toggle.setAttribute("title", isLight ? "Switch to dark theme" : "Switch to light theme");
-          themeMeta.setAttribute("content", isLight ? "#f4f7f5" : "#0b0f17");
+          themeMeta.setAttribute("content", isLight ? "#f5f7fb" : "#080d18");
         };
 
         toggle.addEventListener("click", () => {
           const nextTheme = root.dataset.theme === "light" ? "dark" : "light";
           root.dataset.theme = nextTheme;
-          localStorage.setItem("nikae-theme", nextTheme);
+          try {
+            localStorage.setItem("nikae-theme", nextTheme);
+          } catch (_) {}
           updateToggle();
         });
 
         updateToggle();
+
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+
+        const revealItems = Array.from(document.querySelectorAll("[data-reveal]"));
+        if ("IntersectionObserver" in window) {
+          root.classList.add("reveal-ready");
+          const revealObserver = new IntersectionObserver(
+            (entries, observer) => {
+              entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              });
+            },
+            { rootMargin: "0px 0px -8%", threshold: 0.12 }
+          );
+
+          revealItems.forEach((item) => revealObserver.observe(item));
+        }
+
+        const sectionLinks = Array.from(document.querySelectorAll("[data-section-link]"));
+        const observedSections = ["projects", "about", "resume"]
+          .map((id) => document.getElementById(id))
+          .filter(Boolean);
+
+        if ("IntersectionObserver" in window) {
+          const observer = new IntersectionObserver(
+            (entries) => {
+              const visible = entries
+                .filter((entry) => entry.isIntersecting)
+                .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+              if (!visible) return;
+
+              sectionLinks.forEach((link) => {
+                const isActive = link.dataset.sectionLink === visible.target.id;
+                if (isActive) {
+                  link.setAttribute("aria-current", "true");
+                } else {
+                  link.removeAttribute("aria-current");
+                }
+              });
+            },
+            { rootMargin: "-20% 0px -65%", threshold: [0.05, 0.25, 0.5] }
+          );
+
+          observedSections.forEach((section) => observer.observe(section));
+        }
       })();
     </script>
   </body>
