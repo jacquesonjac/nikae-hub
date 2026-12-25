@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html id="page-top" lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,10 +21,16 @@
         background: #eef2f7;
       }
 
+      html {
+        scroll-behavior: smooth;
+      }
+
       .toolbar {
         width: 210mm;
         margin: 20px auto 10px;
         display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
         justify-content: flex-end;
       }
 
@@ -39,6 +45,11 @@
         text-decoration: none;
         font-size: 13px;
         font-weight: 700;
+      }
+
+      .toolbar .home-link {
+        background: #e4efe8;
+        color: #16794a;
       }
 
       .resume {
@@ -158,6 +169,48 @@
         color: #111827;
       }
 
+      .back-to-top {
+        position: fixed;
+        right: 24px;
+        bottom: 24px;
+        z-index: 20;
+        display: flex;
+        width: 48px;
+        height: 48px;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #cbd5e1;
+        border-radius: 50%;
+        background: #16794a;
+        color: #fff;
+        box-shadow: 0 8px 24px rgba(27, 39, 59, 0.22);
+        font-size: 1.5rem;
+        font-weight: 800;
+        line-height: 1;
+        text-decoration: none;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(8px);
+        transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
+        visibility: hidden;
+      }
+
+      .back-to-top.is-visible {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+        visibility: visible;
+      }
+
+      .back-to-top:hover {
+        background: #0f633a;
+      }
+
+      .back-to-top:focus-visible {
+        outline: 3px solid #16794a;
+        outline-offset: 3px;
+      }
+
       @media (max-width: 800px) {
         .toolbar,
         .resume {
@@ -179,7 +232,8 @@
           background: #fff;
         }
 
-        .toolbar {
+        .toolbar,
+        .back-to-top {
           display: none;
         }
 
@@ -190,10 +244,21 @@
           box-shadow: none;
         }
       }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        .back-to-top {
+          transition: none;
+        }
+      }
     </style>
   </head>
   <body>
     <div class="toolbar">
+      <a class="home-link" href="https://nikae.net/">← Back to nikae.net</a>
       <a href="../assets/documents/jacob-daudi-malugu-resume.pdf" download>Download PDF</a>
     </div>
 
@@ -294,5 +359,16 @@
         </p>
       </section>
     </main>
+    <a class="back-to-top" href="#page-top" aria-label="Back to top" title="Back to top">↑</a>
+    <script>
+      (() => {
+        const backToTop = document.querySelector(".back-to-top");
+        const updateBackToTop = () => {
+          backToTop.classList.toggle("is-visible", window.scrollY > 320);
+        };
+        window.addEventListener("scroll", updateBackToTop, { passive: true });
+        updateBackToTop();
+      })();
+    </script>
   </body>
 </html>
